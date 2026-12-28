@@ -1,0 +1,225 @@
+.tutor-booking-overview {
+    padding: 28px;
+}
+
+.tutor-booking-overview .tutor-booking-reference {
+    margin: 0 0 14px;
+    color: var(--color-muted);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.tutor-booking-status {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 7px;
+    max-width: 100%;
+    padding: 7px 10px;
+    border-radius: 7px;
+    background: var(--color-surface-blue);
+    color: var(--color-primary);
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.tutor-booking-status[data-status="COMPLETED"] {
+    background: #eaf5ef;
+    color: #287452;
+}
+
+.tutor-booking-status[data-status="CANCELLED"] {
+    background: #f0f1f3;
+    color: #626975;
+}
+
+.tutor-booking-status[data-awaiting-update="true"] {
+    background: #fff2dc;
+    color: #8a5700;
+}
+
+.tutor-booking-student {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.tutor-booking-student-avatar {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: var(--color-surface-blue);
+    color: var(--color-primary);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.tutor-booking-student-info {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.tutor-booking-student-info p {
+    margin: 0 0 5px;
+    color: var(--color-ink);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.tutor-booking-student-info a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-primary);
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.tutor-booking-student-info a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.tutor-booking-student-info a:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+.tutor-booking-overview .booking-details-facts {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 26px;
+}
+
+.tutor-booking-overview .booking-details-facts > div {
+    background: #f5f6f9;
+}
+
+.tutor-booking-overview .booking-details-topic {
+    margin-top: 28px;
+    padding-top: 0;
+    padding-bottom: 24px;
+    border-top: 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.tutor-booking-overview .booking-details-topic h2 {
+    color: var(--color-muted);
+    font-weight: 400;
+}
+
+.tutor-booking-overview .booking-details-topic p {
+    color: var(--color-ink);
+}
+
+.tutor-booking-overview .booking-details-meeting {
+    background: #f4f6fb;
+}
+
+.tutor-booking-materials {
+    padding: 26px 24px 0;
+    overflow: hidden;
+}
+
+.tutor-booking-materials > p {
+    margin-top: 8px;
+}
+
+.tutor-lesson-materials {
+    margin: 22px -24px 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tutor-lesson-material {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) auto;
+    align-items: start;
+    gap: 16px;
+    padding: 22px 24px;
+    border-top: 1px solid #e8edf4;
+}
+
+.tutor-material-icon {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 11px;
+    background: var(--color-surface-blue);
+    color: #526d99;
+}
+
+.tutor-material-info {
+    min-width: 0;
+}
+
+.tutor-material-info h3 {
+    margin: 0;
+    color: var(--color-ink);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.tutor-material-info p {
+    margin: 7px 0 0;
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.tutor-material-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: start;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--color-muted);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.tutor-material-action:hover:not(:disabled) {
+    background: var(--color-surface-blue);
+    color: var(--color-primary);
+}
+
+.tutor-material-action:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}
+
+.tutor-booking-materials > p:last-child {
+    margin-bottom: 24px;
+}
+
+.tutor-materials-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.tutor-materials-heading p {
+    margin: 8px 0 0;
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.6;
+}

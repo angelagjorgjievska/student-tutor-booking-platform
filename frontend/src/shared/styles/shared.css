@@ -1,0 +1,57 @@
+/* Images inside avatar containers */
+.tutor-avatar img,
+.header-user-avatar img,
+.student-booking-avatar img,
+.booking-tutor-avatar img,
+.tutor-profile-avatar img,
+.tutor-profile-photo-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Issue and history headings */
+.tutor-issue-response h3,
+.slot-history-heading h3,
+.booking-issue-resolution h3 {
+    margin: 0;
+    color: var(--color-primary);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.tutor-issue-response p,
+.booking-issue-resolution-text {
+    margin: 10px 0 0;
+    color: #334563;
+    font-size: 14px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* Selected primary controls */
+.header-actions .register-button,
+.material-lesson-categories button[aria-pressed="true"],
+.share-material-types button[aria-pressed="true"],
+.admin-payments-filters button[aria-pressed='true'],
+.admin-subject-filter.is-active,
+.admin-issue-report-footer .admin-issue-report-action,
+.tutor-booking-outcome-filter[aria-pressed="true"],
+.tutor-dashboard-action--primary,
+.tutor-availability-add-button.is-primary,
+.tutor-review-reply-primary {
+    border-color: var(--color-primary);
+    background: var(--color-primary);
+    color: var(--color-surface);
+}
+
+/* Fieldset reset */
+.lesson-outcome-fields,
+.booking-reschedule-selection,
+.contact-fields {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}

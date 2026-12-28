@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --color-page: #f5f2eb;
+  --color-surface: #ffffff;
+  --color-surface-warm: #fbf9f5;
+  --color-surface-muted: #eeebe3;
+  --color-border-warm: #e2dcd1;
+  --color-border: #dce2ea;
+  --color-primary: #20365b;
+  --color-primary-hover: #162946;
+  --color-ink: #172944;
+  --color-text: #252a33;
+  --color-muted: #526078;
+  --color-surface-blue: #edf2f8;
+  --color-focus: #496998;
+  --color-warning: #914015;
+  --color-warning-surface: #fff2e5;
+  --color-warning-border: #e8be9e;
+  --radius-control: 10px;
+  --radius-panel: 18px;
+  --transition-fast: 150ms;
+  --transition-normal: 160ms;
+  --transition-slow: 200ms;
+  --shadow-panel: 0 1px 2px rgb(23 41 68 / 4%), 0 8px 24px rgb(23 41 68 / 5%);
+  --font-body: "Plus Jakarta Sans", Arial, sans-serif;
+  --font-display: "DM Serif Display", Georgia, serif;
+  --header-height: 60px;
+
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background: var(--color-page);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0ms;
+    --transition-normal: 0ms;
+    --transition-slow: 0ms;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  margin: 0;
+  background: var(--color-page);
+}
+
+:where(button, input, select, textarea) {
+  font-family: inherit;
+}
+
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}

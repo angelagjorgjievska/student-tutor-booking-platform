@@ -1,0 +1,227 @@
+.login-page {
+    max-width: 420px;
+    padding: clamp(20px, 4vw, 36px);
+    border: 1px solid var(--color-border-warm);
+    border-radius: var(--radius-panel);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-panel);
+    width: min(100% - 32px, 440px);
+}
+
+.login-page h1 {
+    margin: 0 0 8px;
+    font-family: var(--font-display);
+    font-size: 30px;
+    font-weight: 400;
+    color: var(--color-ink);
+}
+
+.login-page > p {
+    margin: 0 0 24px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--color-muted);
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.login-form label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-ink);
+}
+
+.login-form input, .login-form select {
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid var(--color-border-warm);
+    border-radius: var(--radius-control);
+    font-family: inherit;
+    font-size: 14px;
+    min-height: 44px;
+    background: var(--color-surface);
+    color: var(--color-ink);
+}
+
+.login-form button {
+    margin-top: 8px;
+    padding: 13px;
+    border: 0;
+    border-radius: var(--radius-control);
+    background: var(--color-primary);
+    color: var(--color-surface);
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    min-height: 44px;
+}
+
+.login-form button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.login-form input:focus-visible,
+.login-form select:focus-visible,
+.login-form button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+.login-error {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #a52a2a;
+}
+
+.login-page.register-page {
+    max-width: 480px;
+    margin: 48px auto;
+    padding: clamp(20px, 4vw, 36px);
+    border-color: var(--color-border-warm);
+    border-radius: var(--radius-panel);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-panel);
+    width: min(100% - 32px, 480px);
+}
+
+.register-page h1 {
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.register-page > p {
+    font-size: 14px;
+}
+
+.register-page .login-form {
+    gap: 8px;
+}
+
+.register-page .login-form > label:not(:first-child) {
+    margin-top: 10px;
+}
+
+.register-page .login-form > input {
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font-size: 16px;
+    transition: border-color var(--transition-slow);
+}
+
+.register-page .login-form > input:hover {
+    border-color: #a7b7cf;
+}
+
+.register-role-picker {
+    min-inline-size: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.register-role-picker legend {
+    margin-bottom: 8px;
+    padding: 0;
+    color: var(--color-ink);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.register-role-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.register-role-option span {
+    display: grid;
+    min-height: 44px;
+    place-items: center;
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: var(--color-surface);
+    color: #536079;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.register-role-option input:checked + span {
+    border-color: var(--color-primary);
+    background: var(--color-surface-blue);
+    color: var(--color-primary);
+}
+
+.register-role-option input:focus-visible + span {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.register-role-option input:disabled + span {
+    opacity: 0.65;
+    cursor: default;
+}
+
+.register-page .login-form button {
+    min-height: 48px;
+    margin-top: 16px;
+    border-radius: 10px;
+    background: var(--color-primary);
+    font-size: 14px;
+    transition: background-color var(--transition-slow);
+}
+
+.register-page .login-form button:hover:not(:disabled) {
+    background: var(--color-primary-hover);
+}
+
+.register-page > .register-signin {
+    margin: 24px 0 0;
+    text-align: center;
+    font-size: 13px;
+}
+
+.register-signin a {
+    color: var(--color-primary);
+    font-weight: 600;
+    text-underline-offset: 3px;
+}
+
+.register-signin a:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .login-page.register-page {
+        margin: 28px auto;
+        padding: 24px 20px;
+        border-radius: 16px;
+    }
+
+    .register-page h1 {
+        font-size: 28px;
+    }
+}
+
+.login-success {
+    margin: 0 0 8px;
+    padding: 12px 14px;
+    border: 1px solid #cce5d8;
+    border-radius: 10px;
+    background: #edf7f1;
+    color: #256346;
+    font-size: 13px;
+    line-height: 1.6;
+}

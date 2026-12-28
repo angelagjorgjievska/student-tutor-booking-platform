@@ -1,0 +1,96 @@
+.booking-dialog:has(.lesson-outcome-form) {
+    width: min(560px, calc(100% - 32px));
+}
+
+.lesson-outcome-form {
+    display: grid;
+    gap: 20px;
+}
+
+.lesson-outcome-fields legend {
+    margin-bottom: 12px;
+    padding: 0;
+    color: var(--color-ink);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.lesson-outcome-choice {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    padding: 14px;
+    border: 1px solid #d7dfeb;
+    border-radius: 9px;
+    background: var(--color-surface);
+    color: var(--color-ink);
+    cursor: pointer;
+}
+
+.lesson-outcome-choice:has(input:checked) {
+    border-color: #718bb4;
+    background: #f1f5fb;
+}
+
+.lesson-outcome-choice input {
+    flex-shrink: 0;
+    width: 17px;
+    height: 17px;
+    margin: 0;
+    accent-color: var(--color-primary);
+}
+
+.lesson-outcome-choice strong {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.lesson-outcome-description {
+    display: block;
+    margin-top: 4px;
+    color: var(--color-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.lesson-outcome-reasons {
+    display: grid;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.lesson-outcome-reasons label {
+    color: var(--color-ink);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.lesson-outcome-reasons select,
+.lesson-outcome-reasons textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 11px 12px;
+    border: 1px solid #d7dfeb;
+    border-radius: 8px;
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font: inherit;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.lesson-outcome-reasons textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.lesson-outcome-reasons select:focus-visible,
+.lesson-outcome-reasons textarea:focus-visible {
+    outline: 2px solid #a5b9dc;
+    outline-offset: 2px;
+}
+
+.lesson-outcome-form .booking-dialog-actions {
+    margin-top: 0;
+}

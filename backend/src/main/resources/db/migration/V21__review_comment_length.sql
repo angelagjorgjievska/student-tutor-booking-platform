@@ -1,0 +1,2 @@
+ALTER TABLE reviews
+    ALTER COLUMN comment TYPE VARCHAR(1000);

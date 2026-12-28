@@ -1,0 +1,2 @@
+ALTER TABLE availability_slots
+    ADD COLUMN withdrawn BOOLEAN NOT NULL DEFAULT FALSE;

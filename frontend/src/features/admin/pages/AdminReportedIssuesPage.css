@@ -1,0 +1,211 @@
+.admin-issues-list {
+    display: grid;
+    gap: 18px;
+}
+
+.admin-issue-status {
+    padding: 6px 10px;
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+.admin-issue-status[data-status="OPEN"] {
+    background: #fff4df;
+    color: #98610c;
+}
+
+.admin-issue-status[data-status="RESOLVED"] {
+    background: #e9f4ef;
+    color: #28715d;
+}
+
+.booking-dialog:has(.admin-issue-details) {
+    width: min(680px, calc(100% - 32px));
+    background: var(--color-surface-warm);
+}
+
+.booking-dialog:has(.admin-issue-details) > h2 {
+    margin-bottom: 8px;
+}
+
+.admin-issue-details-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 0 36px 12px 0;
+}
+
+.admin-issue-details-heading > span {
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.admin-issue-type {
+    color: var(--color-primary);
+    background: var(--color-surface-blue);
+}
+
+.admin-issue-reported {
+    margin: 0 0 16px;
+    color: var(--color-muted);
+    font-size: 13px;
+}
+
+.admin-issue-section {
+    display: grid;
+    gap: 12px;
+    padding-block: 18px;
+    border-top: 1px solid var(--color-border-warm);
+}
+
+.admin-issue-section:last-child {
+    padding-bottom: 0;
+}
+
+.admin-issue-section > h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 2px;
+    color: var(--color-muted);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+.admin-issue-section > p,
+.admin-issue-description p {
+    margin: 0;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+.admin-issue-copy,
+.admin-issue-description p {
+    white-space: pre-wrap;
+}
+
+.admin-issue-facts {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+}
+
+.admin-issue-facts > div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+    align-items: baseline;
+    gap: 12px;
+}
+
+.admin-issue-facts dt {
+    color: var(--color-muted);
+}
+
+.admin-issue-facts dd {
+    margin: 0;
+    color: var(--color-ink);
+    font-weight: 600;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.admin-issue-description {
+    padding: 12px 14px;
+    border-radius: var(--radius-control);
+    background: var(--color-surface-blue);
+}
+
+.admin-issue-person-email {
+    display: block;
+    margin-top: 3px;
+    color: var(--color-muted);
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.admin-issue-section .tutor-issue-response {
+    margin-top: 2px;
+    border: 1px solid var(--color-border-warm);
+    border-inline-start: 3px solid var(--color-border-warm);
+    border-radius: var(--radius-control);
+    background: var(--color-surface-muted);
+}
+
+.admin-issue-description h3 {
+    margin: 0 0 6px;
+    color: var(--color-muted);
+    font-size: 13px;
+}
+
+.admin-issue-description p + p {
+    margin-top: 8px;
+}
+
+.admin-issue-resolution-form {
+    display: grid;
+    gap: 12px;
+}
+
+.admin-issue-resolution-form .admin-subject-message,
+.admin-issue-resolution-form .admin-subject-message-hint {
+    margin: 0;
+}
+
+.admin-issue-resolution-note {
+    margin: 0;
+    padding: 12px 14px;
+    border-radius: var(--radius-control);
+    background: var(--color-surface-muted);
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.admin-issue-resolution-count {
+    justify-self: end;
+    color: var(--color-muted);
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+}
+
+.admin-issue-section .booking-dialog-actions {
+    justify-content: flex-start;
+    margin-top: 4px;
+}
+
+@media (max-width: 420px) {
+    .admin-issue-facts > div {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2px;
+    }
+
+    .admin-issue-facts dd {
+        text-align: start;
+    }
+}
+
+.admin-subject-message select {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: var(--color-surface);
+    color: var(--color-primary);
+    font: inherit;
+}
+
+.admin-subject-message select:focus-visible {
+    outline: 2px solid #7182a0;
+    outline-offset: 3px;
+}
+
+.admin-subject-message select:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

@@ -1,0 +1,121 @@
+.booking-dialog:has(.share-material-form) {
+    width: min(720px, calc(100% - 32px));
+    padding: 30px;
+}
+
+.share-material-form {
+    display: grid;
+    gap: 22px;
+}
+
+.share-material-lesson > span,
+.share-material-field label {
+    display: block;
+    color: var(--color-ink);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.share-material-lesson > span {
+    margin-bottom: 9px;
+}
+
+.share-material-lesson p {
+    margin: 0;
+    padding: 14px;
+    border: 1px solid #d7dfeb;
+    border-radius: 9px;
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.share-material-types {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 9px;
+}
+
+.share-material-types button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 46px;
+    padding: 10px;
+    border: 1px solid #d7dfeb;
+    border-radius: 9px;
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.share-material-types button[aria-pressed="false"]:hover:not(:disabled) {
+    background: var(--color-surface-blue);
+}
+
+.share-material-types button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.share-material-field {
+    display: grid;
+    gap: 9px;
+}
+
+.share-material-field input,
+.share-material-field textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 13px 14px;
+    border: 1px solid #d7dfeb;
+    border-radius: 9px;
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font: inherit;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.share-material-field textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.share-material-field input:focus-visible,
+.share-material-field textarea:focus-visible {
+    outline: 2px solid #a5b9dc;
+    outline-offset: 2px;
+    border-color: #718bb4;
+}
+
+.share-material-field input:disabled,
+.share-material-field textarea:disabled {
+    opacity: 0.65;
+}
+
+.share-material-form .booking-dialog-actions {
+    margin-top: 0;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-border);
+}
+
+@media (max-width: 480px) {
+    .booking-dialog:has(.share-material-form) {
+        padding: 26px 20px;
+    }
+
+    .share-material-types {
+        gap: 6px;
+    }
+
+    .share-material-types button {
+        gap: 6px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,193 @@
+.booking-details-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.booking-details-title {
+    min-width: 0;
+}
+
+.booking-details-cancel {
+    flex-shrink: 0;
+    min-height: 44px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+    color: var(--color-primary);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+    cursor: pointer;
+    transition:
+            background-color var(--transition-fast) ease,
+            border-color var(--transition-fast) ease;
+}
+
+.booking-details-cancel:hover {
+    border-color: var(--color-primary);
+    background: #f0f3f8;
+    color: var(--color-primary);
+}
+
+.booking-reschedule-review {
+    margin-top: 24px;
+}
+
+.booking-details-meeting {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 16px;
+    margin-top: 24px;
+    padding: 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background: #f5f6f8;
+    color: var(--color-primary);
+}
+
+.booking-details-meeting-info h2 {
+    margin: 0;
+    color: var(--color-ink);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.booking-details-meeting-info p {
+    margin: 6px 0 0;
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.booking-details-join {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 12px 18px;
+    border-radius: 10px;
+    background: var(--color-primary);
+    color: var(--color-surface);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color var(--transition-fast) ease;
+}
+
+.booking-details-join:hover {
+    background: var(--color-ink);
+    color: var(--color-surface);
+}
+
+.booking-materials-list {
+    display: grid;
+    gap: 14px;
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.booking-material-item {
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background: var(--color-surface);
+}
+
+.booking-material-item h3 {
+    margin: 0;
+    color: var(--color-ink);
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.booking-material-text {
+    margin: 10px 0 0;
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.booking-material-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--color-primary);
+    font-size: 14px;
+    line-height: 1.7;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+}
+
+.booking-material-link:hover {
+    color: var(--color-ink);
+}
+
+.booking-material-file {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-top: 12px;
+}
+
+.booking-material-filename {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.booking-material-download {
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: #f0f3f8;
+    color: var(--color-primary);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.booking-material-download:not(:disabled):hover {
+    border-color: var(--color-primary);
+    background: #e5ebf4;
+}
+
+.booking-material-download:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.booking-materials-error {
+    margin: 14px 0 0;
+    color: #a03c32;
+    font-size: 14px;
+    line-height: 1.6;
+}

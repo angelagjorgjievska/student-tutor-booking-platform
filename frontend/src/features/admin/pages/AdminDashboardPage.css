@@ -1,0 +1,160 @@
+.admin-dashboard-page .admin-subject-page-heading {
+    margin-bottom: 0;
+}
+
+.admin-dashboard-panels {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(20px, 2.4vw, 32px);
+    margin-top: clamp(28px, 3vw, 40px);
+}
+
+.admin-dashboard-panel {
+    min-width: 0;
+    padding: clamp(20px, 2.3vw, 30px);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-panel);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-panel);
+}
+
+.admin-dashboard-panel-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 16px;
+}
+
+.admin-dashboard-panel-heading h2 {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    gap: 9px;
+    margin: 0;
+    color: var(--color-ink);
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.admin-dashboard-panel-heading svg {
+    flex-shrink: 0;
+    color: var(--color-primary);
+}
+
+.admin-dashboard-panel-count {
+    display: inline-grid;
+    place-items: center;
+    min-width: 24px;
+    min-height: 24px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: var(--color-primary);
+    color: var(--color-surface);
+    font-size: 12px;
+}
+
+.admin-dashboard-panel--issues .admin-dashboard-panel-count {
+    background: #a44a12;
+}
+
+.admin-dashboard-panel--issues .admin-dashboard-panel-heading svg {
+    color: #a44a12;
+}
+
+.admin-dashboard-panel-heading a {
+    color: var(--color-primary);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.admin-dashboard-panel-heading a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.admin-dashboard-list {
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.admin-dashboard-row + .admin-dashboard-row {
+    border-top: 1px solid #e8edf4;
+}
+
+.admin-dashboard-panel:not(.admin-dashboard-panel--issues) .admin-dashboard-row {
+    padding: 14px 0;
+}
+
+.admin-dashboard-row h3,
+.admin-dashboard-issue-copy strong {
+    margin: 0;
+    color: var(--color-ink);
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.admin-dashboard-row p,
+.admin-dashboard-issue-copy > span {
+    margin: 3px 0 0;
+    color: #61728c;
+    font-size: 13px;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.admin-dashboard-issue-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    width: 100%;
+    padding: 14px 0;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.admin-dashboard-issue-copy {
+    display: grid;
+    min-width: 0;
+}
+
+.admin-dashboard-issue-button:hover {
+    background: #f5f7fa;
+}
+
+.admin-dashboard-issue-button:focus-visible {
+    outline: 2px solid #7182a0;
+    outline-offset: 3px;
+}
+
+.admin-dashboard-issue-button time {
+    flex-shrink: 0;
+    color: #61728c;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.admin-dashboard-empty {
+    margin: 18px 0 0;
+    color: #61728c;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 1000px) {
+    .admin-dashboard-panels {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

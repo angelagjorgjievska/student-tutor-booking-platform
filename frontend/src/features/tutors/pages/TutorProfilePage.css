@@ -1,0 +1,779 @@
+.tutor-profile-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+    color: var(--color-primary);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    text-underline-offset: 3px;
+}
+
+.tutor-profile-back:hover {
+    text-decoration: underline;
+}
+
+.tutor-profile-header {
+    display: grid;
+    grid-template-columns: 104px minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+    padding: 28px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border-warm);
+    border-radius: var(--radius-panel) var(--radius-panel) 0 0;
+}
+
+
+.tutor-profile-avatar {
+    width: 104px;
+    height: 104px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 50%;
+    background: var(--color-primary);
+    color: var(--color-surface);
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.tutor-profile-identity {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.tutor-profile-identity h1 {
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.tutor-profile-headline {
+    margin: 8px 0 18px;
+    color: var(--color-primary);
+    line-height: 1.5;
+}
+
+.tutor-profile-headline:has(+ .tutor-profile-email) {
+    margin-bottom: 8px;
+}
+
+.tutor-profile-email {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    max-width: 100%;
+    margin-bottom: 16px;
+    color: var(--color-muted);
+    font-size: 0.875rem;
+    line-height: 1.5;
+    text-decoration: none;
+}
+
+.tutor-profile-email svg,
+.tutor-profile-meta svg,
+.tutor-booking-availability svg {
+    flex-shrink: 0;
+}
+
+.tutor-profile-email span {
+    overflow-wrap: anywhere;
+}
+
+.tutor-profile-email:hover,
+.tutor-profile-email:focus-visible {
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.tutor-profile-meta,
+.tutor-profile-meta > span {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.tutor-profile-meta > span {
+    gap: 8px;
+}
+
+.tutor-profile-meta {
+    gap: 12px 24px;
+    color: #625d56;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.tutor-profile-meta > span:first-child svg {
+    color: #e69a00;
+    fill: currentColor;
+}
+
+.tutor-profile-about {
+    padding: 28px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border-warm);
+    border-top: 0;
+    border-radius: 0 0 var(--radius-panel) var(--radius-panel);
+}
+
+.tutor-profile-about h2 {
+    margin: 0 0 16px;
+    font-family: var(--font-display);
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.tutor-profile-about p {
+    margin: 0;
+    color: #625d56;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.tutor-profile-subjects {
+    margin-top: 24px;
+}
+
+.tutor-profile-subjects h3 {
+    margin: 0 0 12px;
+    font-size: 14px;
+}
+
+.tutor-profile-subject-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.tutor-profile-subject-tags li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    min-width: 0;
+    max-width: 100%;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: #f2f4f7;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.tutor-profile-subject-price {
+    color: #625d56;
+    font-size: 13px;
+}
+
+.tutor-profile-subject-price small {
+    font-size: 12px;
+}
+
+.tutor-profile-subject-price strong {
+    color: var(--color-primary);
+}
+
+.tutor-profile-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    align-items: start;
+    gap: 28px;
+}
+
+.tutor-profile-content,
+.tutor-review-body {
+    min-width: 0;
+}
+
+.tutor-booking-summary {
+    min-width: 0;
+    padding: 24px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border-warm);
+    border-radius: var(--radius-panel);
+    box-shadow: var(--shadow-panel);
+    overflow-wrap: anywhere;
+}
+
+.tutor-booking-price > span,
+.tutor-booking-price small {
+    color: #625d56;
+    font-size: 14px;
+}
+
+.tutor-booking-price strong {
+    font-size: 28px;
+}
+
+.tutor-booking-price small {
+    margin-left: 6px;
+}
+
+.tutor-booking-availability {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+    color: #625d56;
+    font-size: 14px;
+}
+
+.tutor-booking-availability > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.tutor-booking-availability strong {
+    margin-left: auto;
+    color: #24221f;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: right;
+}
+
+@media (max-width: 900px) {
+    .tutor-profile-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+}
+
+.tutor-booking-policy {
+    margin: 20px 0 0;
+    padding-top: 16px;
+    border-top: 1px solid var(--color-border-warm);
+    color: #625d56;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.tutor-booking-rating {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.tutor-booking-rating small {
+    color: #625d56;
+    font-size: 12px;
+}
+
+.tutor-booking-actions {
+    display: grid;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.tutor-booking-actions > a,
+.tutor-booking-actions > button {
+    width: 100%;
+    min-height: 44px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.tutor-booking-actions .save-tutor-button {
+    border: 1px solid var(--color-border-warm);
+    background: var(--color-surface);
+    color: var(--color-primary);
+}
+
+.tutor-booking-actions .save-tutor-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.tutor-profile-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.tutor-profile-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    padding: 20px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border-warm);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.tutor-profile-stat svg {
+    color: var(--color-primary);
+    flex-shrink: 0;
+}
+
+.tutor-profile-stat strong {
+    font-size: 24px;
+    line-height: 1.2;
+}
+
+.tutor-profile-stat span {
+    color: #625d56;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.tutor-profile-reviews {
+    margin-top: 24px;
+    padding: 28px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border-warm);
+    border-radius: var(--radius-panel);
+    font-size: 14px;
+}
+
+.tutor-profile-reviews h2 {
+    margin: 0 0 8px;
+    font-family: var(--font-display);
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.tutor-reviews-summary {
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--color-border-warm);
+}
+.tutor-reviews-average {
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+    color: #625d56;
+    font-size: 12px;
+}
+.tutor-reviews-average > strong {
+    color: var(--color-text);
+    font-size: 52px;
+    line-height: 1;
+}
+
+.tutor-review-distribution-row {
+    display: grid;
+    grid-template-columns: 14px 12px minmax(0, 1fr) 40px;
+    align-items: center;
+    gap: 8px;
+    margin: 4px 0;
+    color: #8a837a;
+    font-size: 12px;
+}
+.tutor-review-distribution-row svg {
+    color: #e9a400;
+}
+.tutor-review-distribution-row progress {
+    display: block;
+    width: 100%;
+    height: 6px;
+    appearance: none;
+    border: 0;
+    border-radius: 999px;
+    background: var(--color-surface-muted);
+}
+.tutor-review-distribution-row > span:last-child {
+    text-align: right;
+}
+@media (max-width: 600px) {
+    .tutor-profile-header {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .tutor-profile-identity h1 {
+        font-size: 28px;
+    }
+    .tutor-profile-about,
+    .tutor-profile-reviews {
+        padding: 20px;
+    }
+    .tutor-profile-stats {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .tutor-reviews-summary {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+}
+.tutor-reviews-average .rating-star-slot,
+.tutor-reviews-average .rating-star-slot svg {
+    width: 18px;
+    height: 18px;
+}
+
+.tutor-review-distribution-row progress::-webkit-progress-bar {
+    background: var(--color-surface-muted);
+    border-radius: 999px;
+}
+
+.tutor-review-distribution-row progress::-webkit-progress-value {
+    background: #e9a400;
+    border-radius: 999px;
+}
+
+.tutor-review-distribution-row progress::-moz-progress-bar {
+    background: #e9a400;
+    border-radius: 999px;
+}
+
+.tutor-review {
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 14px;
+    padding: 24px 0;
+    overflow-wrap: anywhere;
+}
+
+.tutor-review-avatar {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--color-surface-blue);
+    color: var(--color-primary);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.tutor-review-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+}
+
+.tutor-review-heading {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tutor-review-heading h3 { margin: 0; font-size: 14px; }
+.tutor-review-heading span { color: #8a837a; font-size: 12px; }
+
+.tutor-review-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px 8px;
+    color: #8a837a;
+    font-size: 12px;
+}
+
+.tutor-review-meta time { white-space: nowrap; }
+
+.tutor-review p {
+    margin: 8px 0 0;
+    color: #24221f;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+.tutor-review .tutor-review-reply p {
+    margin: 10px 0 0;
+    color: #334563;
+    font-size: 14px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+.tutor-review-reply-management {
+    margin-top: 18px;
+}
+
+.tutor-review-reply-form {
+    display: grid;
+    gap: 10px;
+}
+
+.tutor-review-reply-form label {
+    color: var(--color-primary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.tutor-review-reply-form textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 14px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: var(--color-surface);
+    color: var(--color-primary);
+    font: inherit;
+    font-size: 14px;
+    line-height: 1.7;
+    resize: vertical;
+}
+
+.tutor-review-reply-form-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.tutor-review-reply-count {
+    color: #71809a;
+    font-size: 12px;
+}
+
+.tutor-review-reply-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tutor-review-reply-button {
+    min-height: 38px;
+    padding: 8px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: var(--color-surface);
+    color: var(--color-primary);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.tutor-review-reply-button:hover:not(:disabled) {
+    background: var(--color-surface-blue);
+}
+
+.tutor-review-reply-primary:hover:not(:disabled) {
+    background: #284576;
+}
+
+.tutor-review-reply-button:focus-visible,
+.tutor-review-reply-form textarea:focus-visible {
+    outline: 2px solid #7182a0;
+    outline-offset: 3px;
+}
+
+.tutor-review-reply-button:disabled,
+.tutor-review-reply-form textarea:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.tutor-review-reply-confirmation {
+    display: grid;
+    gap: 12px;
+}
+
+.tutor-review .tutor-review-reply-confirmation p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.tutor-review .tutor-review-reply-error {
+    margin-top: 10px;
+    color: #b42318;
+    font-size: 13px;
+}
+
+.tutor-review-reply {
+    margin-top: 16px;
+    padding: 14px 16px;
+    border: 1px solid #e3e9f2;
+    border-inline-start: 3px solid #8fa4c2;
+    border-radius: 10px;
+    background: #f5f7fb;
+}
+
+.tutor-review-reply-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 12px;
+}
+
+.tutor-review-reply-heading strong {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--color-primary);
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.tutor-review-reply-heading time {
+    color: var(--color-muted);
+    font-size: 0.75rem;
+}
+
+.tutor-review-reply > p {
+    margin: 8px 0 0;
+    color: #364b67;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.tutor-profile-layout .tutor-review {
+    padding-block: 16px;
+    align-items: start;
+}
+
+.tutor-profile-layout .tutor-review + .tutor-review {
+    border-top: 1px solid #e7eaf0;
+}
+
+.tutor-profile-layout .tutor-review-body:not(:has(> p)) .tutor-review-top {
+    align-items: center;
+    min-height: 36px;
+}
+
+.tutor-profile-layout .tutor-review-meta {
+    column-gap: 10px;
+}
+
+.tutor-profile-layout .tutor-review-meta time {
+    padding-inline-start: 10px;
+    border-inline-start: 1px solid #d5deea;
+}
+
+.tutor-profile-layout .public-review-response {
+    margin-top: 2px;
+}
+
+.tutor-profile-layout .public-review-response > summary {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    width: fit-content;
+    margin-left: auto;
+    color: var(--color-primary);
+    font-size: 14px;
+    font-weight: 600;
+    list-style: none;
+    cursor: pointer;
+    padding: 4px 0 4px 10px;
+}
+
+.tutor-profile-layout .public-review-response > summary::-webkit-details-marker {
+    display: none;
+}
+
+.tutor-profile-layout .public-review-response > summary:focus-visible {
+    outline: 2px solid #5274a8;
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+.tutor-profile-layout .public-review-response[open] > summary > svg {
+    transform: rotate(180deg);
+}
+
+.tutor-profile-layout .public-review-response-content {
+    margin-top: 8px;
+    padding: 12px 14px;
+    border-inline-start: 1px solid #8fa5c5;
+    border-radius: 12px;
+    background: #f2f5fa;
+    box-shadow: inset 0 0 0 1px #dce5f2;
+}
+
+.tutor-profile-layout .public-review-response-author {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px 10px;
+}
+
+.tutor-profile-layout .public-review-response-author .tutor-review-avatar {
+    background: var(--color-primary);
+    color: var(--color-surface);
+}
+
+.tutor-profile-layout .public-review-response-author strong {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    color: #1b2d4a;
+    font-size: 14px;
+}
+
+.tutor-profile-layout .public-review-response-author time {
+    display: block;
+    margin-inline-start: auto;
+    white-space: nowrap;
+    color: #626d80;
+    font-size: 12px;
+}
+
+.tutor-profile-layout .public-review-response-author > p {
+    grid-column: 2 / -1;
+    overflow-wrap: anywhere;
+    margin-top: -10px;
+}
+
+@media (min-width: 761px) {
+    .tutor-profile-layout .tutor-review-body:has(> p + .public-review-response) {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: start;
+        column-gap: 16px;
+    }
+
+    .tutor-profile-layout .tutor-review-body:has(> p + .public-review-response)
+        > .tutor-review-top {
+        grid-column: 1 / -1;
+    }
+
+    .tutor-profile-layout .tutor-review-body > p:has(+ .public-review-response) {
+        grid-area: 2 / 1;
+    }
+
+    .tutor-profile-layout .tutor-review-body > p + .public-review-response {
+        grid-area: 2 / 2;
+        margin-top: 8px;
+        min-width: max-content;
+    }
+
+    .tutor-profile-layout .tutor-review-body > p + .public-review-response[open] {
+        grid-column: 1 / -1;
+        min-width: 0;
+        pointer-events: none;
+    }
+
+    .tutor-profile-layout .tutor-review-body > p + .public-review-response > summary {
+        padding: 0;
+        line-height: 1.7;
+        pointer-events: auto;
+    }
+
+    .tutor-profile-layout .tutor-review-body > p + .public-review-response[open]
+        > .public-review-response-content {
+        pointer-events: auto;
+    }
+}

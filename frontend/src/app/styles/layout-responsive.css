@@ -1,0 +1,358 @@
+@media (max-width: 820px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site-header {
+    grid-template-columns: auto minmax(0, 1fr);
+    height: auto;
+    min-height: var(--header-height);
+    padding-block: 8px 4px;
+    row-gap: 4px;
+  }
+
+  .site-header .nav-links {
+    grid-area: 2 / 1 / 3 / -1;
+    justify-content: safe center;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 4px;
+  }
+
+  .site-header .nav-links a {
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+    font-size: 13px;
+  }
+
+  h1 {
+    font-size: 52px;
+  }
+}
+
+@media (max-width: 720px) {
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tutor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tutor-card {
+    width: min(100%, 520px);
+    margin: 0 auto;
+    border-radius: 16px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, max-content);
+    gap: 24px 40px;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .step {
+    min-height: 170px;
+  }
+}
+
+@media (max-width: 460px) {
+  .footer-links,
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .search-form {
+    grid-template-columns: 1fr;
+  }
+
+  .search-form button {
+    width: 100%;
+  }
+
+  .hero-section {
+    padding: 48px 16px 40px;
+  }
+
+  .hero {
+    width: 100%;
+  }
+
+  .hero-badge {
+    font-size: 11px;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .hero-text {
+    font-size: 16px;
+  }
+
+  .cta-actions {
+    flex-direction: column;
+  }
+
+  .cta-actions a {
+    width: 100%;
+  }
+}
+
+.page-shell {
+  width: min(100% - 40px, 1200px);
+  margin: clamp(36px, 5vw, 72px) auto;
+}
+
+.page-shell.student-dashboard-page,
+.page-shell.my-bookings-page {
+  display: grid;
+  grid-template-columns: 244px minmax(0, 1fr);
+  gap: 0;
+  width: 100%;
+  max-width: none;
+  min-height: calc(100dvh - var(--header-height));
+  margin: 0;
+}
+
+.page-shell.student-dashboard-page > .student-dashboard-content,
+.page-shell.my-bookings-page > .my-bookings-content {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 40px clamp(24px, 4vw, 64px) 48px;
+}
+
+@media (min-width: 769px) {
+  .site-header:has(+ :is(.student-dashboard-page, .my-bookings-page) > .student-dashboard-sidebar) {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+}
+
+@media (max-width: 1024px) {
+  .page-shell.student-dashboard-page,
+  .page-shell.my-bookings-page {
+    grid-template-columns: 216px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .page-shell.student-dashboard-page,
+  .page-shell.my-bookings-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .page-shell.student-dashboard-page > .student-dashboard-content,
+  .page-shell.my-bookings-page > .my-bookings-content {
+    padding: 24px 16px 36px;
+  }
+}
+
+.header-user-name {
+  min-width: 0;
+  max-width: 156px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 14px;
+  font-weight: 600;
+  color: #172039;
+}
+
+@media (max-width: 480px) {
+  .tutor-card {
+    padding: 18px;
+  }
+
+  .tutor-card-top {
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .tutor-avatar {
+    width: 56px;
+    height: 56px;
+    font-size: 18px;
+  }
+
+  .tutor-info h3 {
+    font-size: 16px;
+  }
+
+  .header-actions {
+    gap: 10px;
+  }
+
+  .header-user-name {
+    max-width: 80px;
+  }
+}
+
+.tutor-card-save {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50px;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #7a776f;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+          color var(--transition-fast) ease,
+          background-color var(--transition-fast) ease;
+}
+
+.tutor-card-save svg {
+  stroke-width: 1.8;
+}
+
+.tutor-card-save[data-saved="true"] {
+  color: var(--color-primary);
+}
+
+.tutor-card-save:not(:disabled):hover {
+  background: var(--color-surface-blue);
+  color: var(--color-primary);
+}
+
+.tutor-card-save:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.tutor-card-save:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.header-user-identity {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 4px 12px 4px 4px;
+  border: 1px solid var(--color-border-warm);
+  border-radius: 999px;
+  background: var(--color-surface);
+  box-shadow: 0 2px 4px rgb(41 35 25 / 6%);
+  color: var(--color-primary);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.header-user-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: var(--color-surface);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.header-user-avatar[data-role='STUDENT'] {
+  background: var(--color-surface-blue);
+  color: var(--color-primary);
+}
+
+.header-user-avatar img {
+  display: block;
+}
+
+.header-account {
+  position: relative;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.header-account-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 30;
+  width: 210px;
+  max-width: calc(100vw - 32px);
+  padding: 6px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: var(--color-surface);
+  box-shadow: 0 12px 32px rgba(29, 52, 97, 0.12);
+}
+
+.header-account-dropdown .header-account-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--color-primary);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.header-user-identity:hover,
+.header-user-identity[aria-expanded="true"],
+.header-account-dropdown .header-account-item:hover {
+  background: var(--color-surface-blue);
+}
+
+.header-user-identity:focus-visible,
+.header-account-dropdown .header-account-item:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.header-user-identity > svg {
+  flex-shrink: 0;
+  transition: transform var(--transition-slow);
+}
+
+.header-user-identity[aria-expanded="true"] > svg {
+  transform: rotate(180deg);
+}

@@ -1,0 +1,413 @@
+.admin-users-identity strong {
+    font-weight: 600;
+}
+
+.admin-users-empty p {
+    line-height: 1.6;
+}
+
+.admin-users-controls,
+.admin-users-search,
+.admin-users-results-footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-users-controls {
+    flex-wrap: wrap;
+    margin: 24px 0 18px;
+}
+
+.admin-users-search {
+    flex: 1 1 320px;
+    min-width: 0;
+}
+
+.admin-users-search-field {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+}
+
+.admin-users-search-field svg {
+    position: absolute;
+    top: 50%;
+    inset-inline-start: 14px;
+    transform: translateY(-50%);
+    color: #625b51;
+    pointer-events: none;
+}
+
+.admin-users-search input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px 10px 40px;
+    border: 1px solid #b6bfd0;
+    border-radius: 16px;
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font: inherit;
+    font-size: 14px;
+}
+
+.admin-users-role-filter {
+    display: flex;
+    flex-wrap: wrap;
+    min-width: 150px;
+    gap: 3px;
+    padding: 4px;
+    border: 1px solid var(--color-border-warm);
+    border-radius: 16px;
+    background: var(--color-surface);
+}
+
+.admin-users-role-filter button,
+.admin-users-clear {
+    padding: 8px 12px;
+    border: 0;
+    border-radius: 12px;
+    background: transparent;
+    color: #514c44;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.admin-users-role-filter button[aria-pressed="true"] {
+    background: var(--color-primary);
+    color: var(--color-surface);
+    font-weight: 600;
+}
+
+.admin-users-role-filter button[aria-pressed="false"]:hover:not(:disabled) {
+    background: var(--color-surface-warm);
+}
+
+.admin-users-clear {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.admin-users-controls :is(input, button):focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+}
+
+.admin-users-table-wrapper,
+.admin-users-empty {
+    border: 1px solid var(--color-border-warm);
+    border-radius: 16px;
+    background: var(--color-surface);
+}
+
+.admin-users-table-wrapper {
+    overflow-x: auto;
+}
+
+.admin-users-table {
+    width: 100%;
+    min-width: 460px;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+}
+
+.admin-users-table th,
+.admin-users-table td {
+    padding: 12px clamp(14px, 1.5vw, 24px);
+    vertical-align: middle;
+}
+
+.admin-users-table th {
+    background: var(--color-surface-warm);
+    color: #625b51;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+
+}
+
+.admin-users-table th:last-child {
+    width: 1%;
+    padding-right: 110px;
+}
+
+.admin-users-table td {
+    border-top: 1px solid var(--color-surface-muted);
+    color: #514c44;
+    overflow-wrap: anywhere;
+}
+
+.admin-users-table tbody tr:hover {
+    background: #faf8f4;
+}
+
+.admin-users-identity {
+    min-width: 140px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.admin-users-initials {
+    display: grid;
+    flex: 0 0 36px;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 12px;
+    background: var(--color-primary);
+    color: var(--color-surface);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.admin-users-initials[data-role='STUDENT'] {
+    background: var(--color-surface-blue);
+    color: var(--color-primary);
+}
+
+.admin-users-name {
+    display: grid;
+    gap: 3px;
+    color: var(--color-ink);
+}
+
+.admin-users-name small,
+.admin-users-count {
+    color: #625b51;
+    font-size: 12px;
+}
+
+.admin-users-role {
+    white-space: nowrap;
+    display: inline-block;
+    min-width: 68px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.admin-users-role[data-role="TUTOR"] {
+    background: #f7ebe3;
+    color: #954213;
+}
+
+.admin-users-role[data-role="STUDENT"] {
+    background: #eaf4ee;
+    color: #28634e;
+}
+
+.admin-users-results-footer {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 16px;
+}
+
+.admin-users-count,
+.admin-users-results-footer .pagination {
+    margin: 0;
+}
+
+.admin-users-empty {
+    padding: 24px;
+    color: #625b51;
+}
+
+.admin-users-empty h2 {
+    margin: 0 0 8px;
+    color: var(--color-ink);
+    font-size: 20px;
+}
+
+.admin-users-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.admin-users-eyebrow {
+    display: block;
+    margin-bottom: 8px;
+    color: #496686;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.admin-users-heading h1 {
+    margin: 0;
+}
+
+.admin-users-total,
+.admin-users-panel {
+    border: 1px solid var(--color-border-warm);
+    background: var(--color-surface);
+}
+
+.admin-users-total {
+    box-shadow: var(--shadow-panel);
+    padding: 12px 16px;
+    border-radius: 12px;
+    color: var(--color-muted);
+    font-size: 13px;
+}
+
+.admin-users-total strong {
+    margin-inline-end: 5px;
+    color: var(--color-ink);
+}
+
+.admin-users-panel {
+    border-radius: 18px;
+    box-shadow: 0 14px 36px rgb(23 43 77 / 5%);
+}
+
+.admin-users-panel .admin-users-controls {
+    gap: 12px;
+    margin: 0;
+    padding: 20px 24px;
+}
+
+.admin-users-panel .admin-users-search {
+    flex: 1 1 240px;
+    max-width: 370px;
+    margin-inline-end: auto;
+}
+
+.admin-users-panel .admin-users-search input {
+    border-color: var(--color-border);
+    border-radius: 10px;
+    background: #f8f9fa;
+}
+
+.admin-users-panel .admin-users-role-filter {
+    border: 0;
+    border-radius: 11px;
+    background: #eef0f1;
+}
+
+.admin-users-panel .admin-users-role-filter button[aria-pressed="true"] {
+    border-radius: 8px;
+    background: var(--color-surface);
+    color: var(--color-ink);
+    box-shadow: 0 2px 5px rgb(23 43 77 / 10%);
+}
+
+.admin-users-panel .admin-users-clear {
+    color: #345785;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.admin-users-clear:disabled {
+    opacity: 0.55;
+    cursor: default;
+}
+
+.admin-users-panel .admin-users-table-wrapper {
+    border: 0;
+    border-block: 1px solid var(--color-surface-muted);
+    border-radius: 0;
+}
+
+.admin-users-panel .admin-users-table {
+    min-width: 580px;
+}
+
+.admin-users-panel .admin-users-table th {
+    background: var(--color-surface-warm);
+    color: var(--color-muted);
+}
+
+.admin-users-panel .admin-users-table th:first-child {
+    width: 33%;
+}
+
+.admin-users-panel .admin-users-table th:nth-child(2) {
+    width: 15%;
+}
+
+.admin-users-panel .admin-users-table td {
+    padding-block: 16px;
+}
+
+.admin-users-panel .admin-users-id {
+    color: var(--color-muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.admin-users-panel .admin-users-initials,
+.admin-users-panel .admin-users-role[data-role="TUTOR"] {
+    background: #e7eef8;
+    color: #345785;
+}
+
+.admin-users-panel .admin-users-role {
+    min-width: 0;
+    border-radius: 6px;
+}
+
+.admin-users-panel .admin-users-results-footer,
+.admin-users-panel > p[role="status"],
+.admin-users-panel .admin-users-empty {
+    margin: 0;
+    padding: 16px 24px;
+}
+
+.admin-users-panel .admin-users-empty {
+    border: 0;
+    border-top: 1px solid var(--color-surface-muted);
+    border-radius: 0;
+}
+
+@media (max-width: 600px) {
+    .admin-users-search {
+        flex-basis: 100%;
+    }
+
+    .admin-users-panel .admin-users-search {
+        flex-basis: 100%;
+        max-width: none;
+    }
+
+    .admin-users-role-filter {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .admin-users-panel .admin-users-controls,
+    .admin-users-panel .admin-users-results-footer {
+        padding-inline: 14px;
+    }
+}
+
+.admin-subject-entry-meta {
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.admin-subject-content .admin-subject-add {
+    padding-inline: 16px;
+    border-radius: 10px;
+}
+
+.admin-subject-entry-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px 8px;
+    min-width: 0;
+    max-width: 100%;
+}

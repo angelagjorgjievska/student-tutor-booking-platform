@@ -1,0 +1,32 @@
+# Dependencies and generated build output
+node_modules/
+target/
+dist/
+dist-ssr/
+coverage/
+
+# Local IDE settings
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/*
+!.vscode/extensions.json
+
+# Local environment files; keep the configuration example
+.env
+.env.*
+!.env.example
+*.local
+
+# Runtime data and logs
+uploads/
+logs/
+*.log
+
+# Browser profiles and temporary files
+design/chrome-profile/
+*.tmp
+*.dmp
+.DS_Store
+Thumbs.db

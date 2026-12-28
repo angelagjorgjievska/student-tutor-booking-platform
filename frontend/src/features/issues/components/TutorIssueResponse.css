@@ -1,0 +1,16 @@
+.tutor-issue-response {
+    margin-top: 18px;
+    padding: 16px 18px;
+    border-left: 3px solid var(--color-primary);
+    border-radius: 0 10px 10px 0;
+    background: var(--color-surface-blue);
+}
+
+.tutor-issue-response-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    margin-top: 12px;
+    color: #71809a;
+    font-size: 12px;
+}

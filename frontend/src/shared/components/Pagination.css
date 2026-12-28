@@ -1,0 +1,77 @@
+.pagination {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin-top: 24px;
+}
+
+nav.pagination > button,
+nav.pagination > .pagination-gap {
+    display: grid;
+    place-items: center;
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: var(--color-surface);
+    color: var(--color-primary);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+
+.pagination > button {
+    cursor: pointer;
+}
+
+.pagination > button:hover:not(:disabled):not([aria-current='page']) {
+    border-color: #c5d0df;
+    background: var(--color-surface-blue);
+}
+
+.pagination > button[aria-current='page'] {
+    border-color: var(--color-primary);
+    background: var(--color-primary);
+    color: var(--color-surface);
+}
+
+.pagination > button:disabled {
+    background: #f4f4f3;
+    color: #8794a7;
+    cursor: default;
+}
+
+.pagination > button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.pagination > .pagination-gap {
+    color: var(--color-muted);
+}
+
+.admin-users-panel .pagination,
+.admin-subjects-panel-footer .pagination,
+.admin-payments-pagination .pagination,
+.student-payments-pagination .pagination {
+    margin-top: 0;
+}
+
+@media (max-width: 540px) {
+    .pagination {
+        gap: 4px;
+    }
+
+    .pagination > button,
+    .pagination > .pagination-gap {
+        min-width: 36px;
+        height: 36px;
+        padding: 0 10px;
+    }
+}

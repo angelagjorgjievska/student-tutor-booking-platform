@@ -1,0 +1,339 @@
+.booking-dialog {
+    position: fixed;
+    inset: 0;
+    width: min(480px, calc(100% - 32px));
+    height: fit-content;
+    max-height: calc(100dvh - 48px);
+    margin: auto;
+    padding: clamp(20px, 4vw, 32px);
+    overflow-y: auto;
+    border: 1px solid var(--color-border-warm);
+    border-radius: var(--radius-panel);
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font-family: inherit;
+    font-size: 14px;
+    box-shadow:
+            0 24px 64px rgb(0 0 0 / 20%),
+            0 4px 12px rgb(0 0 0 / 8%);
+}
+
+.booking-dialog::backdrop {
+    background: rgb(17 26 42 / 55%);
+}
+
+.booking-dialog > h2 {
+    margin: 0 0 26px;
+    padding-right: 30px;
+    font-family: var(--font-display);
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.25;
+    letter-spacing: -0.3px;
+}
+
+.booking-dialog-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--color-muted);
+    font-family: inherit;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.booking-dialog-close:hover {
+    background: var(--color-surface-muted);
+}
+
+.booking-dialog-description {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.booking-dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.booking-dialog-actions button {
+    min-height: 44px;
+    padding: 11px 18px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-control);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.booking-dialog .booking-dialog-secondary {
+    border-color: var(--color-border);
+    background: var(--color-surface);
+    color: var(--color-ink);
+}
+
+.booking-dialog-secondary:hover {
+    background: #f3f5f8;
+}
+
+.booking-dialog-primary {
+    background: var(--color-primary);
+    color: var(--color-surface);
+}
+
+.booking-dialog-primary:hover:not(:disabled) {
+    background: var(--color-primary-hover);
+}
+
+.booking-dialog-actions button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.booking-dialog button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .booking-dialog {
+        padding: 28px 20px;
+    }
+
+    .booking-dialog > h2 {
+        font-size: 24px;
+    }
+
+    .booking-dialog-actions button {
+        flex: 1;
+    }
+}
+
+.booking-review-details {
+    display: grid;
+    gap: 14px;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.booking-review-details > div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    align-items: start;
+    gap: 20px;
+}
+
+.booking-review-details dt {
+    color: #758092;
+}
+
+.booking-review-details dd {
+    margin: 0;
+    text-align: right;
+    color: var(--color-ink);
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+.booking-review-topic {
+    white-space: pre-line;
+}
+
+.booking-review-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid var(--color-border);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.booking-review-total strong {
+    font-family: var(--font-display);
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.booking-dialog-close:disabled {
+    opacity: 0.4;
+    cursor: wait;
+}
+
+.booking-dialog-error {
+    margin: 0;
+    color: #a33428;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.booking-success {
+    display: grid;
+    gap: 20px;
+}
+
+.booking-success .booking-dialog-description strong {
+    color: var(--color-ink);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.booking-success-details {
+    display: grid;
+    gap: 10px;
+    padding: 14px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: var(--color-surface-warm);
+}
+
+.booking-success-details p {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.booking-success-details svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--color-muted);
+}
+
+.booking-success-details p:first-child svg {
+    color: #309b70;
+}
+
+.booking-success-details span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.booking-success-meeting,
+.booking-success-actions a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 12px 16px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.booking-success-meeting svg {
+    flex-shrink: 0;
+}
+
+.booking-success-meeting:hover,
+.booking-success-actions a:hover {
+    background: #f3f5f8;
+}
+
+.booking-success-meeting:focus-visible,
+.booking-success-actions a:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+.booking-success-actions {
+    display: grid;
+    gap: 12px;
+}
+
+.booking-success-id {
+    margin: 0;
+    color: #758092;
+    font-size: 12px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.booking-success-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.booking-success-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #e0ebe2;
+    color: #309b70;
+}
+
+.booking-cancellation {
+    display: grid;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.booking-cancellation label {
+    font-weight: 600;
+}
+
+.booking-cancellation textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font: inherit;
+    line-height: 1.5;
+    resize: vertical;
+}
+
+.booking-cancellation textarea:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.booking-hold-notice {
+    margin: 0 0 20px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: var(--color-surface-blue);
+    color: var(--color-primary);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.booking-hold-notice strong {
+    font-variant-numeric: tabular-nums;
+}

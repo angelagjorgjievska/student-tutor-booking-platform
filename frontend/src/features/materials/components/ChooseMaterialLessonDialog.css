@@ -1,0 +1,92 @@
+.booking-dialog:has(.material-lesson-picker) {
+    width: min(680px, calc(100% - 32px));
+}
+
+.material-lesson-picker {
+    display: grid;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.material-lesson-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.material-lesson-categories button {
+    min-height: 40px;
+    padding: 8px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: var(--color-surface);
+    color: var(--color-muted);
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.material-lesson-options {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.material-lesson-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    padding: 16px;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.material-lesson-option:hover {
+    border-color: #7182a0;
+    background: #f5f7fb;
+}
+
+.material-lesson-option-info {
+    display: grid;
+    gap: 5px;
+    min-width: 0;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.material-lesson-option-info strong {
+    font-size: 14px;
+}
+
+.material-lesson-option-info > span {
+    color: var(--color-muted);
+}
+
+.material-lesson-option-select {
+    flex-shrink: 0;
+    color: var(--color-primary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.material-lesson-picker-empty {
+    margin: 0;
+    padding: 20px 0;
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.material-lesson-picker > .booking-dialog-actions {
+    margin-top: 0;
+}
